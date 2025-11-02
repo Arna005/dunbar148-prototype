@@ -1,0 +1,275 @@
+/* Home Page spesifikke stiler */
+.home-page {
+  background-color: #ffffff;
+}
+
+/* Hero seksjon */
+.hero-section {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d4a7c 100%);
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.hero-overlay {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  margin: 0 0 2rem 0;
+  font-weight: 300;
+}
+
+.welcome-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-width: 300px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.welcome-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.welcome-card p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+/* Seksjoner */
+.section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.section-title {
+  color: #1e3a5f;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Enkle gruppe-ikoner */
+.groups-grid-simple {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.group-icon-card {
+  text-align: center;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+  min-width: 100px;
+  transition: transform 0.2s;
+}
+
+.group-icon-card:hover {
+  transform: translateY(-2px);
+}
+
+.group-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.group-name {
+  font-weight: 600;
+  color: #1e3a5f;
+  margin-bottom: 0.25rem;
+}
+
+.member-count {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+/* Anbefalte grupper liste */
+.recommended-groups {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.group-list-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.group-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  flex: 1;
+}
+
+.group-emoji {
+  font-size: 2rem;
+}
+
+.group-info h3 {
+  margin: 0 0 0.25rem 0;
+  color: #1e293b;
+}
+
+.group-info p {
+  margin: 0 0 0.5rem 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.group-tags {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.group-tags span {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.join-btn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.join-btn:hover {
+  background-color: #ea580c;
+}
+
+/* Responsiv design */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 2rem 1rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  
+  .section {
+    padding: 1.5rem 1rem;
+  }
+  
+  .groups-grid-simple {
+    gap: 1rem;
+  }
+  
+  .group-list-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .join-btn {
+    align-self: flex-end;
+  }
+}
+
+
+/* Leave knapp stil */
+.leave-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.6rem;
+}
+
+.leave-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Warning state for nesten fulle grupper */
+.join-btn.warning {
+  background-color: #f59e0b;
+  animation: pulse 2s infinite;
+}
+
+.join-btn.warning:hover {
+  background-color: #d97706;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Empty state for ingen grupper */
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+}
+
+.empty-state p {
+  margin: 0.5rem 0;
+}
+
+
+/* GroupsPage spesifikke stiler */
+.joined-groups-section,
+.available-groups-section {
+  margin-bottom: 3rem;
+}
+
+.joined-groups-section h3,
+.available-groups-section h3 {
+  color: #1e3a5f;
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+/* Medlemskapskort styling */
+.group-list-card.member {
+  border-left: 4px solid #10b981;
+}
+
+/* Empty state styling */
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 2px dashed #e2e8f0;
+}
+
+.empty-state p {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,143 @@
+.group-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.group-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.group-card.almost-full {
+  border-left: 4px solid #f97316;
+}
+
+.group-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.group-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.group-info {
+  flex: 1;
+}
+
+.group-name {
+  margin: 0 0 0.25rem 0;
+  color: #1e293b;
+  font-size: 1.2rem;
+}
+
+.group-members {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.group-description {
+  color: #475569;
+  margin: 0 0 1rem 0;
+  line-height: 1.5;
+}
+
+.group-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.membership-progress {
+  background-color: #e2e8f0;
+  border-radius: 4px;
+  height: 6px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #10b981;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.almost-full .progress-bar {
+  background-color: #f97316;
+}
+
+.join-button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.join-button:not(.member):not(.warning) {
+  background-color: #1e3a5f;
+  color: white;
+}
+
+.join-button.warning {
+  background-color: #f97316;
+  color: white;
+}
+
+.join-button.member {
+  background-color: #10b981;
+  color: white;
+  cursor: not-allowed;
+}
+
+.join-button:hover:not(.member) {
+  opacity: 0.9;
+}
+
+
+.clickable:hover {
+  opacity: 0.8;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.view-details-btn {
+  background: #64748b;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.view-details-btn:hover {
+  background: #475569;
+}
+
+.join-button {
+  flex: 1;
+}

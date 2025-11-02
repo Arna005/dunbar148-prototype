@@ -1,0 +1,327 @@
+.group-feed-page {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+/* Header */
+.feed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #1e3a5f;
+  color: white;
+}
+
+.back-button {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.feed-title h1 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.feed-title p {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.settings-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Welcome banner */
+.welcome-banner {
+  background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.welcome-banner h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+}
+
+.welcome-banner p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Feed actions */
+.feed-actions {
+  padding: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.new-post-btn {
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filter-tab {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.filter-tab.active {
+  background: #1e3a5f;
+  color: white;
+  border-color: #1e3a5f;
+}
+
+/* Feed items */
+.feed-container {
+  padding: 1rem;
+}
+
+.feed-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.feed-item.learning_post {
+  border-left: 4px solid #10b981;
+}
+
+.feed-item.question {
+  border-left: 4px solid #3b82f6;
+}
+
+.feed-item.resource {
+  border-left: 4px solid #f59e0b;
+}
+
+.feed-item.meeting {
+  border-left: 4px solid #ef4444;
+}
+
+.feed-item.success_story {
+  border-left: 4px solid #8b5cf6;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.item-type {
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.item-timestamp {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.item-content h3 {
+  margin: 0 0 0.5rem 0;
+  color: #1e293b;
+  font-size: 1.1rem;
+}
+
+.item-content p {
+  margin: 0 0 1rem 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.resource-tag {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Item footer */
+.item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #1e3a5f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.author-name {
+  font-weight: 600;
+  color: #374151;
+}
+
+.item-metrics {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.metric {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.status.solved {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* Item actions */
+.item-actions {
+  display: flex;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.action-btn:hover {
+  background: #f8fafc;
+  color: #374151;
+}
+
+/* Responsiv design */
+@media (max-width: 768px) {
+  .group-feed-page {
+    padding: 0;
+  }
+  
+  .feed-header {
+    padding: 1rem;
+  }
+  
+  .feed-title h1 {
+    font-size: 1.1rem;
+  }
+  
+  .item-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .item-metrics {
+    align-self: flex-end;
+  }
+}
+
+
+/* Like funksjonalitet styling */
+.like-count.liked {
+  color: #f97316;
+  font-weight: bold;
+}
+
+.like-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: all 0.2s;
+}
+
+.like-btn.liked {
+  color: #f97316;
+  font-weight: 600;
+}
+
+.like-btn:hover {
+  background: #fff7ed;
+  color: #f97316;
+}
+
+.like-btn.liked:hover {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+/* Like animasjon */
+@keyframes likePop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.like-btn.liked {
+  animation: likePop 0.3s ease;
+}
+
+/* Item metrics med like emphasis */
+.item-metrics .metric {
+  transition: color 0.2s;
+}
+
+.item-metrics .like-count:hover {
+  color: #f97316;
+}

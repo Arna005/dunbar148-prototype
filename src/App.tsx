@@ -1,25 +1,38 @@
 import React from 'react';
-import logo from './logo.svg';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
+
+import Header from './components/Header';
+import HomePage from './pages/HomePage';
+import GroupsPage from './pages/GroupsPage';
+import ProfilePage from './pages/ProfilePage';
+import GroupDetailsPage from './pages/GroupDetailsPage';
+import GroupFeedPage from './pages/GroupFeedPage';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+        {/* Fixed header visible on all pages */}
+        <Header />
+        
+        {/* Main content area with route-specific content */}
+        <main className="main-content">
+          <Routes>
+            {/* Public routes */}
+            <Route path="/" element={<HomePage />} />
+            <Route path="/groups" element={<GroupsPage />} />
+            <Route path="/profile" element={<ProfilePage />} />
+            
+            {/* Group-specific routes */}
+            <Route path="/group/:groupId" element={<GroupDetailsPage />} />
+            <Route path="/group/:groupId/feed" element={<GroupFeedPage />} />
+            
+          </Routes>
+        </main>
+      </div>
+    </Router>
   );
 }
 
