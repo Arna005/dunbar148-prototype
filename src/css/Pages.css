@@ -1,9 +1,7 @@
-/* Home Page spesifikke stiler */
 .home-page {
   background-color: #ffffff;
 }
 
-/* Hero seksjon */
 .hero-section {
   background: linear-gradient(135deg, #1e3a5f 0%, #2d4a7c 100%);
   color: white;
@@ -44,7 +42,7 @@
   font-size: 0.9rem;
 }
 
-/* Seksjoner */
+/* Sections */
 .section {
   max-width: 800px;
   margin: 0 auto;
@@ -58,7 +56,7 @@
   font-weight: 600;
 }
 
-/* Enkle gruppe-ikoner */
+/* Simple group icons */
 .groups-grid-simple {
   display: flex;
   gap: 1.5rem;
@@ -95,7 +93,7 @@
   color: #64748b;
 }
 
-/* Anbefalte grupper liste */
+/* Recommended groups list */
 .recommended-groups {
   max-width: 500px;
   margin: 0 auto;
@@ -163,7 +161,7 @@
   background-color: #ea580c;
 }
 
-/* Responsiv design */
+/* Responsive design */
 @media (max-width: 768px) {
   .hero-section {
     padding: 2rem 1rem;
@@ -193,7 +191,7 @@
 }
 
 
-/* Leave knapp stil */
+/* Leave button style */
 .leave-btn {
   background-color: #ef4444;
   color: white;
@@ -211,7 +209,7 @@
   background-color: #dc2626;
 }
 
-/* Warning state for nesten fulle grupper */
+/* Warning state for almost full groups */
 .join-btn.warning {
   background-color: #f59e0b;
   animation: pulse 2s infinite;
@@ -227,7 +225,7 @@
   100% { transform: scale(1); }
 }
 
-/* Empty state for ingen grupper */
+/* Empty state for no groups */
 .empty-state {
   text-align: center;
   padding: 2rem;
@@ -239,7 +237,7 @@
 }
 
 
-/* GroupsPage spesifikke stiler */
+/* GroupsPage specific styles */
 .joined-groups-section,
 .available-groups-section {
   margin-bottom: 3rem;
@@ -254,7 +252,7 @@
   padding-bottom: 0.5rem;
 }
 
-/* Medlemskapskort styling */
+/* Membership card styling */
 .group-list-card.member {
   border-left: 4px solid #10b981;
 }

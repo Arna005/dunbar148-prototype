@@ -6,20 +6,9 @@ import '../css/Header.css';
 const Header: React.FC = () => {
   const location = useLocation();
 
-
   return (
     <header className="header" role="banner">
       <div className="header-content">
-        {/* Logo/Brand */}
-        <div className="logo">
-          <Link to="/" aria-label="Dunbar148 Home">
-            <img 
-              src="/Dunbar148-logo.png" 
-              alt="Dunbar148" 
-              className="logo-image"
-            />
-          </Link>
-        </div>
 
         {/* Main Navigation */}
         <nav className="navigation" role="navigation" aria-label="Main navigation">

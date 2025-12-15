@@ -1,7 +1,6 @@
-# Dunbar148 Prototype - Project Structure
+# Dunbar Prototype - Project Structure
 
 ## **Key Features Implemented:**
-
 - **React Router** for navigation between pages
 - **TypeScript** for type safety
 - **Responsive Design** for mobile and desktop
@@ -12,7 +11,7 @@
 1. **Home** → User's groups + recommendations
 2. **Groups** → Browse all available groups  
 3. **Group Details** → Group info + join/leave
-4. **Group Feed** → Activity and discussions
+4. **Group Feed** → Activity and discussions 
 5. **Profile** → User statistics and info
 
 

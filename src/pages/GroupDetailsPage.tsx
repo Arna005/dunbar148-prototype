@@ -29,7 +29,7 @@ const GroupDetailsPage: React.FC = () => {
   const { groupId } = useParams<{ groupId: string }>();
   const navigate = useNavigate();
   
-  // Mock data for gruppen
+  // Mock data for the group
   const [group, setGroup] = useState<Group>({
     id: groupId || '1',
     name: 'Produktledelse',
@@ -45,7 +45,7 @@ const GroupDetailsPage: React.FC = () => {
     activityLevel: 'high'
   });
 
-  // Mock data for medlemmer
+  // Mock data for the members
   const [members, setMembers] = useState<GroupMember[]>([
     { id: '1', name: 'Kari Nordmann', role: 'admin', joinDate: '2024-01-15' },
     { id: '2', name: 'Ola Hansen', role: 'member', joinDate: '2024-01-20' },
@@ -63,7 +63,8 @@ const GroupDetailsPage: React.FC = () => {
       isMember: true,
       currentMembers: prev.currentMembers + 1
     }));
-    // Legg til bruker som medlem
+
+    // Add user as member
     setMembers(prev => [...prev, {
       id: 'current-user',
       name: 'Deg',
@@ -79,7 +80,8 @@ const GroupDetailsPage: React.FC = () => {
       isMember: false,
       currentMembers: prev.currentMembers - 1
     }));
-    // Fjern bruker fra medlemsliste
+
+    // Remove user from member list
     setMembers(prev => prev.filter(member => member.id !== 'current-user'));
   };
 
@@ -88,7 +90,8 @@ const GroupDetailsPage: React.FC = () => {
 
   return (
     <div className="group-details-page">
-      {/* Header med tilbake-knapp */}
+
+      {/* Header with back button */}
       <div className="group-header-section">
         <button className="back-button" onClick={() => navigate(-1)}>
           ← Tilbake
@@ -105,7 +108,7 @@ const GroupDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Handlingsknapper */}
+      {/* Buttons */}
       <div className="action-buttons">
         {!isJoined ? (
           <button 
@@ -141,7 +144,7 @@ const GroupDetailsPage: React.FC = () => {
         )}
       </div>
 
-      {/* Gruppebeskrivelse */}
+      {/* Group description */}
       <div className="description-section">
         <h2>Om gruppen</h2>
         <p>{group.fullDescription}</p>
@@ -177,7 +180,7 @@ const GroupDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Medlemsliste */}
+      {/* Members list */}
       <div className="members-section">
         <h2>Medlemmer ({members.length})</h2>
         <div className="members-list">
@@ -202,7 +205,7 @@ const GroupDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Gruppeadministrasjon (kun for admin) */}
+      {/* Group administration (admin only) */}
       {members.some(m => m.id === 'current-user' && m.role === 'admin') && (
         <div className="admin-section">
           <h2>Gruppeadministrasjon</h2>

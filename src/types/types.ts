@@ -1,13 +1,12 @@
 // GROUP RELATED TYPES
-
 export interface Group {
   id: string;
   name: string;
-  shortName?: string; // For display in compact views
+  shortName?: string; 
   description: string;
-  fullDescription?: string; // For detailed group pages
+  fullDescription?: string; 
   currentMembers: number;
-  maxMembers: number; // Always 148 based on Dunbar's research
+  maxMembers: number;
   category: string;
   tags: string[];
   isMember: boolean;
@@ -31,7 +30,7 @@ export interface User {
   name: string;
   email?: string;
   joinDate: string;
-  groups: string[]; // Array of group IDs the user belongs to
+  groups: string[]; 
   activityStats?: {
     totalGroups: number;
     activeDays: number;
@@ -55,7 +54,11 @@ export interface FeedItem {
   type: FeedItemType;
   title: string;
   content: string;
-  author: GroupMember;
+  author: {
+    id: string;
+    name: string;
+    role: 'admin' | 'member';
+  };
   timestamp: string;
   metrics: {
     upvotes?: number;
@@ -64,9 +67,25 @@ export interface FeedItem {
     comments?: number;
   };
   status?: 'solved' | 'active';
-  resourceType?: ResourceType;
+  resourceType?: 'book' | 'article' | 'video' | 'template';
+  userHasLiked?: boolean;
+  comments?: Comment[];
+  showComments?: boolean;
+}
+
+export interface Comment {
+  id: string;
+  author: {
+    id: string;
+    name: string;
+    role: 'admin' | 'member';
+  };
+  content: string;
+  timestamp: string;
+  upvotes?: number;
   userHasLiked?: boolean;
 }
+
 
 // COMPONENT PROP TYPES 
 

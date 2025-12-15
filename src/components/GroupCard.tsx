@@ -22,7 +22,6 @@ const GroupCard: React.FC<GroupCardProps> = ({
 
   /**
    * Join group feature
-   * Prevents default event and calls parent handler
    */
   const handleJoinClick = (e: React.MouseEvent) => {
     e.stopPropagation(); // Prevent navigation when clicking join button
